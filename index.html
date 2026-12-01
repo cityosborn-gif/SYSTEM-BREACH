@@ -4,62 +4,148 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0b111b">
-    <title>SYSTEM BREACH | Visitor Information</title>
+    <meta name="theme-color" content="#080d15">
+
+    <title>SYSTEM BREACH | Security Dashboard</title>
+
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
+
 <body>
 
-    <main class="container">
+    <main class="dashboard">
 
-        <header class="header">
-            <div class="brand">SYSTEM <span>BREACH</span></div>
-            <div class="status">
+        <header class="topbar">
+            <div class="brand">
+                SYSTEM <span>BREACH</span>
+                <small>VISITOR INTELLIGENCE CENTER</small>
+            </div>
+
+            <div class="online-status">
                 <span class="status-dot"></span>
-                ONLINE
+                SYSTEM ONLINE
             </div>
         </header>
 
-        <section class="visitor-panel">
-
-            <div class="panel-heading">
-                <span class="shield">◆</span>
-                <p>VISITOR INFORMATION</p>
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">CYBERSECURITY MONITORING</p>
+                <h1>Visitor Dashboard</h1>
+                <p class="subtitle">
+                    Live information provided by your browser
+                    and your approved local device helper.
+                </p>
             </div>
 
-            <div class="info-card">
-                <span class="label">PUBLIC IP ADDRESS</span>
-                <h1 id="ipAddress">Loading...</h1>
-                <p id="ipStatus">Checking public IP address...</p>
+            <div class="session-badge">
+                <span class="status-dot"></span>
+                ACTIVE SESSION
             </div>
+        </section>
 
-            <div class="info-card">
-    <span class="label">DEVICE NAME</span>
+        <section class="stats-grid">
 
-    <h2 id="username">Not connected</h2>
+            <article class="info-card">
+                <div class="card-heading">
+                    <span>NETWORK INFORMATION</span>
+                    <span class="card-icon">⌘</span>
+                </div>
 
-    <p id="deviceStatus">
-        Connect your local device helper to display your device name.
-    </p>
+                <p class="label">PUBLIC IP ADDRESS</p>
+                <h2 id="ipAddress">Loading...</h2>
+                <p id="ipStatus" class="card-description">
+                    Checking public IP address...
+                </p>
+            </article>
 
-    <button id="connectDeviceButton" type="button">
-        CONNECT MY DEVICE
-    </button>
-</div>
+            <article class="info-card">
+                <div class="card-heading">
+                    <span>DEVICE INFORMATION</span>
+                    <span class="card-icon">▣</span>
+                </div>
 
-           <div class="privacy-note">
-    <span>ⓘ</span>
-    Your device name is requested from your computer only
-    when you click CONNECT MY DEVICE. Your public IP address
-    is retrieved through an external IP lookup service.
-    This page does not save these details.
-</div>
+                <p class="label">DEVICE NAME</p>
+                <h2 id="username">Not connected</h2>
+
+                <p id="deviceStatus" class="card-description">
+                    Local helper not connected.
+                </p>
+
+                <button id="connectDeviceButton" type="button">
+                    CONNECT MY DEVICE
+                </button>
+            </article>
+
+            <article class="info-card">
+                <div class="card-heading">
+                    <span>OPERATING SYSTEM</span>
+                    <span class="card-icon">◈</span>
+                </div>
+
+                <p class="label">BROWSER-REPORTED PLATFORM</p>
+                <h2 id="operatingSystem">Detecting...</h2>
+
+                <p class="card-description">
+                    Based on browser information.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <div class="card-heading">
+                    <span>BROWSER INFORMATION</span>
+                    <span class="card-icon">◎</span>
+                </div>
+
+                <p class="label">BROWSER</p>
+                <h2 id="browserName">Detecting...</h2>
+
+                <p id="screenInfo" class="card-description">
+                    Checking screen dimensions...
+                </p>
+            </article>
 
         </section>
 
+        <section class="connection-panel">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">LIVE MONITOR</p>
+                    <h2>Connection Activity</h2>
+                </div>
+
+                <span id="connectionIndicator" class="activity-label">
+                    WAITING
+                </span>
+            </div>
+
+            <div class="connection-animation" id="connectionAnimation">
+                <div class="scan-line"></div>
+                <div class="scan-circle">SB</div>
+                <p id="animationMessage">
+                    Waiting for device connection...
+                </p>
+            </div>
+
+        </section>
+
+        <section class="privacy-panel">
+            <span class="privacy-icon">ⓘ</span>
+
+            <p>
+                Device details are requested from your browser or
+                local helper. Your public IP is retrieved through
+                an external lookup provider. This page does not
+                save these details. Your hosting provider and
+                external services may have their own logging policies.
+            </p>
+        </section>
+
         <footer>
-            SYSTEM BREACH SIMULATOR · VISITOR PAGE
+            SYSTEM BREACH SIMULATOR
+            <span>·</span>
+            VISITOR INFORMATION CENTER
         </footer>
 
     </main>
